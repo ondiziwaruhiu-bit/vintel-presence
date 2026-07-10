@@ -1,0 +1,16 @@
+{
+  "name": "vintel-presence",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Authoritative WebSocket presence + bid-conflict server for VINtel Lane Board",
+  "main": "presence-server.js",
+  "scripts": {
+    "start": "node presence-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
